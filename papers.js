@@ -30,9 +30,9 @@ const papers = [
 // News is dated independently of the publication year. Items may link to a
 // selected paper by ID or to a public resource without adding a publication.
 const newsItems = [
-  {month:"2026-12", paperId:"crossearth-sar", text:"was accepted to AAAI 2027."},
-  {month:"2026-10", name:"EvaOmni", url:"https://arxiv.org/pdf/2610.28444", text:"is officially open-sourced."},
-  {month:"2026-09", paperId:"proclip", text:"was accepted to NeurIPS 2026."},
-  {month:"2026-03", paperId:"fusar-gpt", text:"was accepted to CVPR 2026."},
-  {month:"2025-12", paperId:"of-diff", text:"was accepted to ICLR 2026."}
+  {month:"2026-12", paperId:"crossearth-sar", text:"has been accepted by AAAI 2027."},
+  {month:"2026-10", name:"EvaOmni", url:"https://arxiv.org/pdf/2610.28444", text:"is now open source."},
+  {month:"2026-09", paperId:"proclip", text:"has been accepted by NeurIPS 2026."},
+  {month:"2026-03", paperId:"fusar-gpt", text:"has been accepted by CVPR 2026."},
+  {month:"2025-12", paperId:"of-diff", text:"has been accepted by ICLR 2026."}
 ];
