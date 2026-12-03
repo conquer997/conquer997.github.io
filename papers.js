@@ -13,6 +13,10 @@ const papers = [
    title:"ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder",
    authors:["Xiaoxing Hu","Kaicheng Yang","Ziqi Ye","Ziyang Gong","Qi Ming","Zonghao Guo","Yu Tian","Xiang An","Ziyong Feng","Xue Yang"],
    paper:"https://arxiv.org/abs/2510.18795v5", code:"https://github.com/VisionXLab/ProCLIP", scholar:"hqOjcs7Dif8C"},
+  {id:"freestyle", short:"FreeStyle", venue:"arXiv", year:2026, month:"06",
+   title:"FreeStyle: Free Control of Style-Content Dual-Reference Generation from Community LoRA Mining",
+   authors:["Jinghong Lan","Wei Cheng","Yunuo Chen","Ziqi Ye","Peng Xing","Yixiao Fang","Rui Wang","Yufeng Yang","Xuanyang Zhang","Xianfang Zeng","Difan Zou","Gang Yu","Chi Zhang"],
+   paper:"https://arxiv.org/abs/2606.20506", code:"https://github.com/Blue2Giant/FreeStyle", project:"https://blue2giant.github.io/FreeStyle/", scholar:"Se3iqnhoufwC"},
   {id:"fusar-gpt", short:"FUSAR-GPT", venue:"CVPR", year:2026,
    title:"FUSAR-GPT: A Spatiotemporal Feature-Embedded and Two-Stage Decoupled Visual Language Model for SAR Imagery",
    authors:["Xiaokun Zhang","Yi Yang","Ziqi Ye","Baiyun","Xiaorong Guo","Qingchen Fang","Ruyi Zhang","Xinpeng Zhou","Haipeng Wang"],
@@ -33,6 +37,7 @@ const newsItems = [
   {month:"2026-12", paperId:"crossearth-sar", text:"has been accepted by AAAI 2027."},
   {month:"2026-10", name:"EvaOmni", url:"https://arxiv.org/pdf/2610.28444", text:"is now open source."},
   {month:"2026-09", paperId:"proclip", text:"has been accepted by NeurIPS 2026."},
+  {month:"2026-06", paperId:"freestyle", text:"is now available on arXiv."},
   {month:"2026-03", paperId:"fusar-gpt", text:"has been accepted by CVPR 2026."},
   {month:"2025-12", paperId:"of-diff", text:"has been accepted by ICLR 2026."}
 ];
