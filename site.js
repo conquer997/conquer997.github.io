@@ -29,8 +29,11 @@
     const title=make('h3');title.append(link(p.title,p.paper));
     const authors=make('p','authors');p.authors.forEach((n,k)=>authors.append(k?', ':'',n==='Ziqi Ye'?make('strong','',n):n));
     const links=make('div','resources');
-    links.append(link('Paper ↗',p.paper),link('Code ↗',p.code));
+    links.append(link('Paper ↗',p.paper));
+    if(p.code)links.append(link('Code ↗',p.code));
     if(p.project)links.append(link('Project ↗',p.project));
+    if(p.huggingface)links.append(link('Hugging Face ↗',p.huggingface));
+    if(p.dataset)links.append(link('Dataset ↗',p.dataset));
     if(p.scholar)links.append(link('Scholar ↗','https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=GA0gV5cAAAAJ&citation_for_view=GA0gV5cAAAAJ:'+p.scholar));
     words.append(meta,title,authors,links);article.append(thumb,words);$('#papers').append(article);byId.set(p.id,article);
   }
@@ -49,7 +52,7 @@
     }
     sentence.append(' '+item.text);li.append(date,sentence);$('#news-list').append(li);
   }
-  const years=['All',...new Set(papers.map(p=>String(p.year)))];
+  const years=['All',...[...new Set(papers.map(p=>String(p.year)))].sort((a,b)=>b-a)];
   for(const year of years){const b=make('button','filter',year);b.type='button';b.onclick=()=>select(year);$('#filters').append(b);}
   function select(year){
     for(const p of papers)byId.get(p.id).hidden=year!=='All'&&String(p.year)!==year;

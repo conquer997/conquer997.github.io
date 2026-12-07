@@ -1,10 +1,18 @@
-// Selected Publications, in display order. Year = conference edition
-// or, for a preprint, the first arXiv submission year (not the last revision).
+// Display order follows the acceptance or preprint announcement, newest first.
+// The year on a venue badge is its conference edition, not the announcement date.
 const papers = [
+  {id:"controlearth", short:"ControlEarth", venue:"arXiv", year:2026, month:"12",
+   title:"ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+   authors:["Ziqi Ye","Zepeng Xin","Zhen Zou","Danfeng Li","Ziyang Gong","Hongruixuan Chen","Di Wang","Xiaoxing Hu","Dongshuo Yin","Zhihang Zhong","Yue Zhou","Xiangyong Cao","Xue Yang","Yansheng Li","Haifeng Li","Feng Xu","Haipeng Wang","Junchi Yan"],
+   paper:"https://arxiv.org/pdf/2612.06315", project:"https://conquer997.github.io/ControlEarth/", huggingface:"https://huggingface.co/papers/2612.06315", code:"https://github.com/VisionXLab/ControlEarth", dataset:"https://huggingface.co/datasets/conquer997/ControlEarth-4K"},
+  {id:"airviewcars", short:"AirViewCars", venue:"arXiv", year:2026, month:"12",
+   title:"AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+   authors:["Lan Luo","Haojia Wei","Jue Chen","Ziqi Ye","Xue Jiang","Zhihang Zhong","Yue Zhou"],
+   paper:"https://arxiv.org/abs/2612.05439", project:"https://rileyluolan.github.io/AirViewCars/", huggingface:"https://huggingface.co/papers/2612.05439"},
   {id:"crossearth-sar", short:"CrossEarth-SAR", venue:"AAAI", year:2027,
    title:"CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation",
    authors:["Ziqi Ye","Ziyang Gong","Ning Liao","Xiaoxing Hu","Di Wang","Hongruixuan Chen","Chen Huang","Yiguo He","Yuru Jia","Xiaoxing Wang","Haipeng Wang","Xue Yang","Junchi Yan"],
-   paper:"https://arxiv.org/abs/2603.12008", code:"https://github.com/VisionXLab/CrossEarth-SAR"},
+   paper:"https://arxiv.org/abs/2603.12008", code:"https://github.com/VisionXLab/CrossEarth-SAR", project:"https://crossearth.cn/"},
   {id:"evaomni", short:"EvaOmni", venue:"arXiv", year:2026, month:"10",
    title:"EvaOmni: An Evidence-Grounded Benchmark for Audio-Visual Reasoning",
    authors:["Xiaoxing Hu","Wenxi Yao","Chaoyuan Shi","Ziqi Ye","Xiaorong Guo","Peixuan Li","Zhuoran Sun","Ziyang Gong","Peiyuan Zhang","Mingxin Liu","Shuran Ma","Hongbo Liu","Xiaomin Yu","Yu Tian","Wentao Wang","Zhenjie Yang","Jian Hu","Yunhang Shen","Haoyu Cao","Xue Yang"],
@@ -34,7 +42,9 @@ const papers = [
 // News is dated independently of the publication year. Items may link to a
 // selected paper by ID or to a public resource without adding a publication.
 const newsItems = [
-  {month:"2026-12", paperId:"crossearth-sar", text:"has been accepted by AAAI 2027."},
+  {month:"2026-12", paperId:"controlearth", text:"is now available on arXiv."},
+  {month:"2026-12", paperId:"airviewcars", text:"is now available on arXiv."},
+  {month:"2026-12", paperId:"crossearth-sar", text:"and CrossEarth-Wave have been accepted by AAAI 2027."},
   {month:"2026-10", name:"EvaOmni", url:"https://arxiv.org/pdf/2610.28444", text:"is now open source."},
   {month:"2026-09", paperId:"proclip", text:"has been accepted by NeurIPS 2026."},
   {month:"2026-06", paperId:"freestyle", text:"is now available on arXiv."},
